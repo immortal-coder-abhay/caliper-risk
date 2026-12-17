@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:57:47Z",
+  "generated_at": "2026-12-17T05:32:59Z",
   "metrics": {
     "brier": 0.1352,
     "pr_auc": 0.5546,
